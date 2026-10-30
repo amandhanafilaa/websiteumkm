@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Toko Pakaian - Zeze Collection</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -39,8 +40,8 @@
 
         <section
           class="catalog-product"
-          aria-labelledby="produk-pilihan-title"
-        >
+          aria-labelledby="produk-pilihan-title">
+
           <h2 id="produk-pilihan-title">Produk Pilihan</h2>
           <div class="product-grid">
             <article class="product-card">
@@ -108,6 +109,16 @@
         </section>
       </div>
 
+      <!-- pertemuan 9  -->
+      <section class="section" aria-labelledby="produk-dinamis-title">
+        <div class="section-header">
+          <p class="eyebrow">Data Javascript </p>
+          <h2 id="produk-dinamis-title">produk dari data lokal</h2>
+          <p id="produk-ringkasan">data produk akan dimuat melalui javascript</p>
+        </div>
+        <div id="produk-dinamis" class="js-product-grid"></div>
+      </section>
+
       <section aria-labelledby="harga-title">
         <h2 id="harga-title">Daftar Harga</h2>
         <div
@@ -162,6 +173,10 @@
           </table>
         </div>
       </section>
+
+
+
+    
     </main>
     <footer class="site-footer">
       <p>&copy; 2026 Zeze Collection. Data pada halaman ini bersifat dummy.</p>
