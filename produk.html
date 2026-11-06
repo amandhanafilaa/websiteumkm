@@ -12,7 +12,24 @@
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Zeze Collection</a>
+        
+        <!-- MENU HAMBURGER (tampil di HP) -->
+        <details class="mobile-menu">
+          <summary aria-label="Buka menu navigasi">
+            <span class="hamburger" aria-hidden="true">☰</span>
+            <span>Menu</span>
+          </summary>
+
         <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang Kami</a></li>
+          <li><a aria-current="page" href="produk.html">Produk</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        </details>
+        <!-- MENU DESKTOP (tampil di layar lebar) -->
+        <ul class="desktop-menu">
           <li><a href="index.html">Beranda</a></li>
           <li><a href="tentang.html">Tentang Kami</a></li>
           <li><a aria-current="page" href="produk.html">Produk</a></li>
@@ -38,10 +55,7 @@
           </ul>
         </section>
 
-        <section
-          class="catalog-product"
-          aria-labelledby="produk-pilihan-title">
-
+        <section class="catalog-product" aria-labelledby="produk-pilihan-title">
           <h2 id="produk-pilihan-title">Produk Pilihan</h2>
           <div class="product-grid">
             <article class="product-card">
@@ -112,9 +126,15 @@
       <!-- pertemuan 9  -->
       <section class="section" aria-labelledby="produk-dinamis-title">
         <div class="section-header">
-          <p class="eyebrow">Data Javascript </p>
+          <p class="eyebrow">Data Javascript</p>
           <h2 id="produk-dinamis-title">produk dari data lokal</h2>
-          <p id="produk-ringkasan">data produk akan dimuat melalui javascript</p>
+          <p id="produk-ringkasan">
+            data produk akan dimuat melalui javascript
+          </p>
+          <p id="produk-unggulan">
+            Produk unggulan akan ditentukan melalui JavaScript.
+          </p>
+          <p id="ringkasan-kategori"></p>
         </div>
         <div id="produk-dinamis" class="js-product-grid"></div>
       </section>
@@ -173,10 +193,6 @@
           </table>
         </div>
       </section>
-
-
-
-    
     </main>
     <footer class="site-footer">
       <p>&copy; 2026 Zeze Collection. Data pada halaman ini bersifat dummy.</p>
