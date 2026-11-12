@@ -12,7 +12,7 @@
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Zeze Collection</a>
-        
+
         <!-- MENU HAMBURGER (tampil di HP) -->
         <details class="mobile-menu">
           <summary aria-label="Buka menu navigasi">
@@ -20,13 +20,13 @@
             <span>Menu</span>
           </summary>
 
-        <ul>
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a aria-current="page" href="produk.html">Produk</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a aria-current="page" href="produk.html">Produk</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
         </details>
         <!-- MENU DESKTOP (tampil di layar lebar) -->
         <ul class="desktop-menu">
@@ -124,7 +124,7 @@
       </div>
 
       <!-- pertemuan 9  -->
-      <section class="section" aria-labelledby="produk-dinamis-title">
+      <!-- <section class="section" aria-labelledby="produk-dinamis-title">
         <div class="section-header">
           <p class="eyebrow">Data Javascript</p>
           <h2 id="produk-dinamis-title">produk dari data lokal</h2>
@@ -137,6 +137,38 @@
           <p id="ringkasan-kategori"></p>
         </div>
         <div id="produk-dinamis" class="js-product-grid"></div>
+      </section> -->
+
+      <section class="product-section" aria-labelledby="produk-title">
+        <div class="section-heading">
+          <p class="eyebrow">Katalog</p>
+          <h2 id="produk-title">Produk Unggulan UMKM</h2>
+          <p id="produk-status" class="produk-status">produk belum dimuat.</p>
+        </div>
+
+        <div class="filter-bar" aria-label="Filter kategori produk">
+          <button type="button" class="filter-button" data-filter="Semua">
+            Semua
+          </button>
+          <button type="button" class="filter-button" data-filter="Kemeja">
+            Kemeja
+          </button>
+          <button type="button" class="filter-button" data-filter="Kaos">
+            Kaos
+          </button>
+          <button
+            type="button"
+            class="filter-button"
+            data-filter="Pakaian Lokal"
+          >
+            Pakaian Lokal
+          </button>
+          <button type="button" class="filter-button" data-filter="Hoodie">
+            Hoodie
+          </button>
+        </div>
+
+        <div id="produk-grid" class="product-grid" aria-live="polite"></div>
       </section>
 
       <section aria-labelledby="harga-title">
@@ -194,6 +226,7 @@
         </div>
       </section>
     </main>
+
     <footer class="site-footer">
       <p>&copy; 2026 Zeze Collection. Data pada halaman ini bersifat dummy.</p>
     </footer>
