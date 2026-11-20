@@ -6,14 +6,13 @@
     <title>Toko Pakaian - Zeze Collection</title>
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/form.js" defer></script>
-    <script src="js/app.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
     <header class="site-header">
       <nav class="nav" aria-label="Navigasi utama">
         <a class="brand" href="index.html">Zeze Collection</a>
-        
+
         <!-- MENU HAMBURGER (tampil di HP) -->
         <details class="mobile-menu">
           <summary aria-label="Buka menu navigasi">
@@ -21,13 +20,13 @@
             <span>Menu</span>
           </summary>
 
-        <ul>
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a href="produk.html">Produk</a></li>
-          <li><a href="galeri.html">Galeri</a></li>
-          <li><a aria-current="page" href="kontak.html">Kontak</a></li>
-        </ul>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a aria-current="page" href="kontak.html">Kontak</a></li>
+          </ul>
         </details>
         <!-- MENU DESKTOP (tampil di layar lebar) -->
         <ul class="desktop-menu">
@@ -37,13 +36,15 @@
           <li><a href="galeri.html">Galeri</a></li>
           <li><a aria-current="page" href="kontak.html">Kontak</a></li>
         </ul>
-        
       </nav>
     </header>
+
     <main id="konten" class="page">
       <h1>Kontak Zeze Collection</h1>
       <p>Silakan kirim pertanyaan tentang produk, pesanan, atau kerja sama.</p>
-      <form id="form-kontak" action="#" method="post">
+      <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+
+      <form id="form-kontak" action="#" method="post" novalidate>
         <div class="field">
           <label for="nama">Nama lengkap</label>
           <input
@@ -53,7 +54,9 @@
             autocomplete="name"
             required
             minlength="3"
+            aria-describedby="nama-error"
           />
+          <p id="nama-error" class="field-error" aria-live="polite"></p>
         </div>
 
         <div class="field">
@@ -64,7 +67,9 @@
             type="email"
             autocomplete="email"
             required
+            aria-describedby="email-error"
           />
+          <p id="email-error" class="field-error" aria-live="polite"></p>
         </div>
 
         <div class="field">
@@ -76,16 +81,28 @@
             autocomplete="tel"
             aria-describedby="bantuan-whatsapp"
             required
+            pattern="08[0-9]{8,11}"
+            aria-describedby="bantuan-whatsapp nomor-WhatsApp-error"
           />
 
           <small id="bantuan-whatsapp">
             Masukkan nomor WhatsApp aktif, contoh: 081234567890.
           </small>
+          <p
+            id="nomor-WhatsApp-error"
+            class="field-error"
+            aria-live="polite"
+          ></p>
         </div>
 
         <div class="field">
           <label for="paket">Paket yang diminati</label>
-          <select id="paket" name="paket" required>
+          <select
+            id="paket"
+            name="paket"
+            required
+            aria-describedby="paket-error"
+          >
             <option value="">Pilih paket</option>
             <option value="kemeja-wanita">Paket Kemeja Wanita</option>
             <option value="kemeja-pria">Paket Kemeja Pria</option>
@@ -95,9 +112,10 @@
             </option>
             <option value="hoodie-lokal">Paket Hoodie Lokal</option>
           </select>
+          <p id="paket-error" class="field-error" aria-live="polite"></p>
         </div>
 
-        <fieldset>
+        <fieldset aria-describedby="topik-error">
           <legend>Topik pertanyaan</legend>
           <label
             ><input
@@ -116,8 +134,9 @@
             sama</label
           >
         </fieldset>
+        <p id="topik-error" class="field-error" aria-live="polite"></p>
 
-        <fieldset>
+        <fieldset aria-describedby="pilihan-waktu-error">
           <legend>Pilih Waktu Kontak</legend>
           <label
             ><input type="radio" name="pilihan-waktu" value="pagi" required />
@@ -131,14 +150,52 @@
             malam</label
           >
         </fieldset>
+        <p id="pilihan-waktu-error" class="field-error" aria-live="polite"></p>
 
         <div class="field">
           <label for="pesan">Pesan</label>
-          <textarea id="pesan" name="pesan" rows="5" minlength="10"></textarea>
+          <textarea
+            id="pesan"
+            name="pesan"
+            rows="5"
+            minlength="20"
+            aria-describedby="pesan-error"
+          ></textarea>
+          <p id="pesan-error" class="field-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label class="checkbox-label">
+            <input
+              id="setuju"
+              name="setuju"
+              type="checkbox"
+              required
+              aria-describedby="setuju-error"
+            />
+            Saya setuju data dummy ini boleh dipreview.
+          </label>
+          <p id="setuju-error" class="field-error" aria-live="polite"></p>
         </div>
 
         <button type="submit">Tampilkan Preview</button>
       </form>
+
+      <section aria-labelledby="preferensi-title">
+        <h2 id="preferensi-title">Preferensi Kontak</h2>
+        <p>
+          Simpan paket dan topik yang sedang dipilih agar terisi otomatis saat halaman dibuka lagi.
+        </p>
+        <button type="button" id="simpan-preferensi">Simpan Preferensi</button>
+        <button type="button" id="hapus-preferensi" class="ghost-button">
+          Hapus Preferensi
+        </button>
+        <p
+          id="status-preferensi"
+          class="form-feedback success"
+          aria-live="polite"
+        ></p>
+      </section>
 
       <p class="status-success" role="status" hidden>
         ✓ Pesan berhasil dikirim.
