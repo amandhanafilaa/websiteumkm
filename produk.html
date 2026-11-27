@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Toko Pakaian - Zeze Collection</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -143,7 +143,7 @@
         <div class="section-heading">
           <p class="eyebrow">Katalog</p>
           <h2 id="produk-title">Produk Unggulan UMKM</h2>
-          <p id="produk-status" class="produk-status">produk belum dimuat.</p>
+          <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
         </div>
 
         <div class="filter-bar" aria-label="Filter kategori produk">
@@ -166,6 +166,10 @@
           <button type="button" class="filter-button" data-filter="Hoodie">
             Hoodie
           </button>
+           <button type="button" class="filter-button" data-filter="topi">
+            topi
+          </button>
+
         </div>
 
         <div id="produk-grid" class="product-grid" aria-live="polite"></div>

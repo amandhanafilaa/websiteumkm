@@ -1,0 +1,47 @@
+[
+  {
+    "id": "kemeja-wanita",
+    "name": "Kemeja Wanita",
+    "category": "Kemeja",
+    "price": 62000,
+    "stock": 12,
+    "featured": true,
+    "description": "Kemeja wanita berkualitas tinggi dengan desain modern."
+  },
+  {
+    "id": "kemeja-laki-laki",
+    "name": "Kemeja Laki-laki",
+    "category": "Kemeja",
+    "price": 50000,
+    "stock": 4,
+    "featured": false,
+    "description": "Kemeja laki-laki berkualitas tinggi dengan desain modern."
+  },
+  {
+    "id": "kaos-polos",
+    "name": "Kaos Polos",
+    "category": "Kaos",
+    "price": 50000,
+    "stock": 0,
+    "featured": false,
+    "description": "Kaos polos berkualitas tinggi dengan desain modern."
+  },
+  {
+    "id": "pakaian-wanita-lokal",
+    "name": "Pakaian Wanita Lokal",
+    "category": "Pakaian Lokal",
+    "price": 85000,
+    "stock": 9,
+    "featured": true,
+    "description": "Pakaian wanita lokal berkualitas tinggi dengan desain modern."
+  },
+  {
+    "id": "hoodie-lokal",
+    "name": "Hoodie Lokal",
+    "category": "Hoodie",
+    "price": 85000,
+    "stock": 3,
+    "featured": true,
+    "description": "Hoodie lokal berkualitas tinggi dengan desain modern."
+  }
+]
